@@ -1033,5 +1033,30 @@
     "source_start": 222,
     "source_end": 232,
     "source_sha256": "57720f6886eefdc9eacf8d1a492cb38287ca6d6b2fb11c440bcfd9eaa593ded9"
+  },
+  {
+    "title": "The Rebuff Darcy Hears as a Reason to Hope",
+    "summary": "Lady Catherine brings Darcy a report she expects will discourage him, but he hears a reason to ask Elizabeth how she feels.",
+    "topic": "How a hostile account can preserve a detail that gives its listener a reason to reopen a conversation",
+    "passage_index": 1,
+    "quote": "I knew enough of your disposition to be certain, that had you been absolutely, irrevocably decided against me, you would have acknowledged it to Lady Catherine frankly and openly.",
+    "paragraphs": [
+      "Lady Catherine goes to Darcy expecting that her account of a conversation with Elizabeth Bennet will help put an end to any prospect of their marriage. Elizabeth has refused to give her the assurance she wants, and Lady Catherine repeats the parts of the conversation she finds especially presumptuous. She is counting on her nephew to be offended by the same things that offended her. Instead, Darcy hears something in the account that allows him to hope Elizabeth might receive a second proposal differently from the first.",
+      "Darcy explains his reasoning after he and Elizabeth have spoken for themselves. He believes that if Elizabeth were firmly decided against him, she would have said so openly, even to his aunt. He has some basis for expecting frankness. Elizabeth has already refused him once, and when he raises the subject again, he makes it easy for her to end the conversation with a word. Whatever confidence he expresses afterward about knowing her disposition, his manner on the walk leaves room for an answer he would be sorry to hear.",
+      "Lady Catherine's report is useful to Darcy partly because she gives him so much of what happened. A shorter version might have conveyed only that Elizabeth had been rude or stubborn. By dwelling on the expressions that particularly annoyed her, she gives him enough of the exchange to draw an inference of his own. Her indignation tells him how the conversation felt to her. The details tell him something about what Elizabeth was willing to say when pressed.",
+      "There is still more than one way to understand Elizabeth's refusal to give an assurance. She might have objected to being asked for one at all. A person can resent someone else's claim to an answer even when the answer would happen to suit them. What makes Darcy's reading interesting is the modest use he makes of it. He allows himself to bring up the question again, plainly and in private. Elizabeth's reply, delivered with some difficulty, gives him the answer his aunt's account could only make him wonder about.",
+      "Imagine two siblings trying to arrange a birthday dinner for their father. One calls the other afterward, annoyed that their father made a fuss about the reservation. As the story comes out, it turns out he asked how many people were coming and whether the restaurant had a quiet table. The sibling who took the call might hear reluctance in those questions. The sibling who hears about them later might remember how often their father has come home from a noisy dinner disappointed that he hardly heard anyone speak.",
+      "Either sibling could still be wrong about what he wants this time. He might be tired and wish the whole plan would go away, or he might be trying to picture an evening he could enjoy. The second sibling now has a more specific conversation available than a general check on whether he is upset. They can ask how a smaller table somewhere quieter would sound. In Austen's scene, the chance for a better conversation comes from a similarly small opening. Lady Catherine means to settle the matter by telling Darcy what Elizabeth said. Darcy hears enough in her account to want to hear from Elizabeth herself."
+    ],
+    "question": "When someone tells you how badly a conversation went, what detail might make you curious about how the other person would describe it?",
+    "date": "2026-11-28",
+    "slug": "2026-11-28-the-rebuff-darcy-hears-as-a-reason-to-hope",
+    "book_id": 1342,
+    "book_title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "source_url": "https://www.gutenberg.org/ebooks/1342",
+    "source_start": 2348,
+    "source_end": 2366,
+    "source_sha256": "81300b79e8a8d65ac530a97578417d06137e3bbc90622a10a65e5036183d2500"
   }
 ]
