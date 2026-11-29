@@ -1058,5 +1058,31 @@
     "source_start": 2348,
     "source_end": 2366,
     "source_sha256": "81300b79e8a8d65ac530a97578417d06137e3bbc90622a10a65e5036183d2500"
+  },
+  {
+    "title": "The Creature Sees a Full Table",
+    "summary": "Watching the cottagers eat, the creature discovers how easily a person can mistake what a household manages to provide for what it can spare.",
+    "topic": "How seeing what people manage to provide can lead us to overestimate what they have to spare",
+    "passage_index": 2,
+    "quote": "They often, I believe, suffered the pangs of hunger very poignantly, especially the two younger cottagers, for several times they placed food before the old man when they reserved none for themselves.",
+    "paragraphs": [
+      "From his hiding place beside the cottage, the creature in Mary Shelley’s Frankenstein watches a family sit down to eat. He sees a fire, food and people who speak to one another with affection. From where he lies on straw, the house looks luxurious. The two younger cottagers sometimes go apart and seem to weep, which puzzles him. He can name several things that would make his own life easier, and they appear to have them all. He wonders what their tears could mean.",
+      "It takes him a considerable time to discover that the family is poor. They live on vegetables from the garden and milk from a cow they can barely feed in winter. The detail that seems to change his understanding is where the food goes. Several times the younger people serve the old man and keep nothing for themselves. The creature says he believes they were painfully hungry. He can see who gets a share and who goes without, and from that he makes a more careful guess about their lives.",
+      "The old man’s meal had been real all along. So had the warmth of the fire and the affection the creature envied. What changes is his sense of what it costs the family to keep these things going. A plate set in front of someone can look like one share of a plentiful meal when it is the only share available. The younger cottagers’ gentleness had helped give him the impression that life was easy inside the house. Now he sees one of the ways they make life easier for their father.",
+      "That discovery also changes the meaning of something the creature himself has been doing. At night he has been taking food from the family’s store. Shelley gives us no earlier explanation of what he thought the loss meant to them, but he tells us plainly that once he understands it causes them pain, he stops and gathers food in the woods. The household looks different to him when he can follow a missing portion all the way to the person who might have eaten it.",
+      "An ordinary version of that mistake might happen in an apartment building where one neighbor often brings in other people’s packages. She picks them up on her way home and leaves them outside each door. When a resident is going away for a weekend, it seems natural to ask her to keep an eye out for a delivery. She has done it before, and from the resident’s side the whole thing takes about as much time as a walk from the lobby to the elevator.",
+      "Suppose the resident comes home late one evening and finds that neighbor in the lobby, waiting for a package that was supposed to come two hours ago. She had meant to walk to the grocery store before it closed. Carrying a box upstairs is still a small job. Being around when the box arrives can take a whole evening. The resident may have seen every package she ever brought in and still learned very little about what she rearranged to do it.",
+      "The creature gets a rare chance to see both the plate that is served and the places where no plate is set. Often all a person gets is the package at the door, right where they hoped it would be. It makes sense to remember who has helped before when something comes up again. The harder part is judging how much that history tells us about what the next favor will cost."
+    ],
+    "question": "When someone has made a favor look easy more than once, what might help you tell how much room they have to do it again?",
+    "date": "2026-11-29",
+    "slug": "2026-11-29-the-creature-sees-a-full-table",
+    "book_id": 84,
+    "book_title": "Frankenstein",
+    "author": "Mary Shelley",
+    "source_url": "https://www.gutenberg.org/ebooks/84",
+    "source_start": 338,
+    "source_end": 350,
+    "source_sha256": "06c37d2c52d208d3d81eb12c3b10b5edbd7728b73554325ddceadbe2fb427e77"
   }
 ]
