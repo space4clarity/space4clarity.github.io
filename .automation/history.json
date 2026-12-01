@@ -1109,5 +1109,30 @@
     "source_start": 3131,
     "source_end": 3149,
     "source_sha256": "23640c07fcad3eecf144073fab9f2452beb4735271becb179fdd2ac9f61eca75"
+  },
+  {
+    "title": "Who Gets Offered Help on a Good Day?",
+    "summary": "Thoreau’s complaint about philanthropy raises an everyday question about why it can be easier to offer help in a crisis than when someone has room to grow.",
+    "topic": "How waiting for visible trouble can make us overlook the help someone could use while things are going well",
+    "passage_index": 0,
+    "quote": "I never heard of a philanthropic meeting in which it was sincerely proposed to do any good to me, or the like of me.",
+    "paragraphs": [
+      "Thoreau imagines a man coming to his house expressly to do him good and says he would run. It is a deliberately excessive reaction. He compares the visitor to a wind that drives dust into every opening until a person can hardly breathe. Yet a few sentences later he sounds almost aggrieved that no philanthropic meeting has ever seriously considered doing anything for him or anyone like him. What sort of help could he possibly have in mind, given how eager he is to escape the man at his door?",
+      "He gives a clue when he acknowledges Howard as kind and worthy, then asks what even a hundred people like him could do for someone already in good circumstances. Feeding a starving person or warming a freezing one has an obvious purpose. Thoreau is interested in what another person might offer when the need is harder to name. His claim that people are especially worthy of help when they are doing well goes further than it needs to. It does, though, make his question harder to brush aside. What might someone have room for precisely because they are getting along?",
+      "Imagine a coworker who has become good at running a weekly meeting. They send a short agenda, remember to bring in the people who rarely speak, and end on time. If the meetings start running over and people complain, a colleague might offer to sit in and help. As long as the meetings go smoothly, everyone is happy to leave the coworker to it. The ease with which they handle the job makes it feel like a settled matter.",
+      "Suppose that coworker has also mentioned wanting to get better at leading meetings where people disagree. A colleague who has done that kind of work could offer to let them sit in on an upcoming discussion and talk it through afterward. It would take some time, and there would be no immediate problem to point to at the end of it. The coworker might come away with a better sense of when to let an awkward silence stand. They could try that out the next week, while they still have the freedom to experiment in a room that generally trusts them.",
+      "There is an awkwardness to making the offer. A colleague who volunteers detailed feedback on a perfectly good meeting might leave the person running it wondering what went wrong. That brings the unwelcome visitor at Thoreau’s door back into the picture. An offer tied to an interest the coworker has actually expressed gives them an easier way to understand it. They can accept a chance to watch someone work, or decide that this week they would prefer an hour back on their calendar.",
+      "A crisis gives both people a clear reason for the interruption. The leaking pipe needs a bucket, and someone can go get one. When things are going well, the reason for offering an hour of company or instruction may be as slight as a passing remark made weeks ago. The person who made it may even have forgotten saying it. Thoreau’s complaint makes that remark worth remembering. Someone who spends most of the week being counted on might welcome a chance, now and then, to watch how somebody else does the job."
+    ],
+    "question": "When someone in your life seems to have things well in hand, what have they mentioned wanting to try that you could help make possible?",
+    "date": "2026-12-01",
+    "slug": "2026-12-01-who-gets-offered-help-on-a-good-day",
+    "book_id": 205,
+    "book_title": "Walden",
+    "author": "Henry David Thoreau",
+    "source_url": "https://www.gutenberg.org/ebooks/205",
+    "source_start": 137,
+    "source_end": 143,
+    "source_sha256": "57720f6886eefdc9eacf8d1a492cb38287ca6d6b2fb11c440bcfd9eaa593ded9"
   }
 ]
