@@ -1134,5 +1134,31 @@
     "source_start": 137,
     "source_end": 143,
     "source_sha256": "57720f6886eefdc9eacf8d1a492cb38287ca6d6b2fb11c440bcfd9eaa593ded9"
+  },
+  {
+    "title": "What Mr. Collins Means by Put On Your Best",
+    "summary": "As the party dresses for dinner at Rosings, Mr. Collins offers advice that makes Elizabeth responsible for looking both polished and properly inferior.",
+    "topic": "How advice meant to put a guest at ease can make them responsible for keeping differences in rank visible",
+    "passage_index": 0,
+    "quote": "Lady Catherine will not think the worse of you for being simply dressed. She likes to have the distinction of rank preserved.",
+    "paragraphs": [
+      "Before Elizabeth Bennet has even seen the dinner table at Rosings, Mr. Collins has told her how to dress for it. Lady Catherine de Bourgh, his patroness, has invited the whole party to dine, and he is delighted to show his visitors how graciously she receives him. He has been preparing them for the size of the rooms, the number of servants, and the splendor of the dinner. When the women go to dress, he turns his attention to Elizabeth’s clothes.",
+      "His advice sounds practical. Elizabeth can choose the best clothes she already owns, and Lady Catherine will accept a simple outfit. There is something potentially kind in that assurance. An invitation to a grand house can leave a guest wondering whether she is about to arrive conspicuously underdressed. Then Mr. Collins explains Lady Catherine’s preference for keeping rank visible. According to him, some of the difference Elizabeth might have been anxious to conceal is precisely what the hostess likes to see.",
+      "The advice leaves Elizabeth with two jobs. She is to dress well enough to show that she takes the invitation seriously, and simply enough that her place relative to the hostess remains clear. The first job has a fairly easy answer in the wardrobe she brought with her. The second asks her to picture herself through Lady Catherine’s eyes before they have met. Austen gives the instruction to Mr. Collins, so what we hear directly is his account of what Lady Catherine expects. The distinction matters because he takes such pleasure in explaining the rules.",
+      "Elizabeth walks to Rosings with a different set of things on her mind. She enjoys the park and is only mildly impressed by the number and cost of the windows. Maria grows more frightened as they approach the house. Elizabeth feels equal to the visit because nothing she has heard suggests that Lady Catherine possesses unusual talents or virtues. The walk gives us some sense of how much attention Mr. Collins’s preparations can occupy, and how much else there is to notice if the house and its owner inspire less awe.",
+      "Imagine being invited to a small dinner where several people from different parts of your workplace will meet a senior manager. A colleague who has been before tells you to wear whatever you would normally wear to a nice restaurant. That settles a real question. Then the colleague adds that the manager likes junior staff to look as though they belong on the team and still be easy to tell apart from the people who lead it. You may end up wearing the same jacket you would have chosen anyway. Now you have to wonder what someone will read into it.",
+      "The colleague may sincerely be trying to spare you an awkward evening. They may have picked up on a preference that the host has never put into words. Still, their second piece of advice creates an uncertainty that the first had just cleared up. You can check whether a jacket is clean and whether it fits. It is harder to tell, standing in front of the mirror, whether it conveys the right amount of standing in a room you have yet to enter.",
+      "There is an almost comic amount of work going on before anyone sits down at Rosings. Mr. Collins comes to the women’s doors repeatedly to hurry them along, and by the time they reach the steps even Sir William looks uneasy. When they are received, Charlotte, who has arranged to make the introductions herself, does so without the apologies and thanks her husband would have thought necessary. Austen gives us a small glimpse of what it looks like when somebody in the room understands the occasion and spends fewer words proving it."
+    ],
+    "question": "When someone tells you how to fit in at a gathering, what helps you tell which details will make you more comfortable and which will make you watch yourself all evening?",
+    "date": "2026-12-02",
+    "slug": "2026-12-02-what-mr-collins-means-by-put-on-your-best",
+    "book_id": 1342,
+    "book_title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "source_url": "https://www.gutenberg.org/ebooks/1342",
+    "source_start": 1161,
+    "source_end": 1193,
+    "source_sha256": "81300b79e8a8d65ac530a97578417d06137e3bbc90622a10a65e5036183d2500"
   }
 ]
