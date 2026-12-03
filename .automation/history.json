@@ -1160,5 +1160,30 @@
     "source_start": 1161,
     "source_end": 1193,
     "source_sha256": "81300b79e8a8d65ac530a97578417d06137e3bbc90622a10a65e5036183d2500"
+  },
+  {
+    "title": "The Lesson Felix Makes Possible by Slowing Down",
+    "summary": "As Felix teaches Safie, his detailed explanations give the creature, who listens unseen, a way into a book he would otherwise struggle to understand.",
+    "topic": "How explaining the steps a beginner needs can make difficult material accessible to someone else who is quietly following along",
+    "passage_index": 1,
+    "quote": "I should not have understood the purport of this book had not Felix, in reading it, given very minute explanations.",
+    "paragraphs": [
+      "When Safie arrives at the cottage in Mary Shelley’s Frankenstein, the creature watches Felix go from barely able to hide his sorrow to visibly delighted. Safie can say Felix’s name, and the people inside can welcome her with gestures, but they have little spoken language in common. The creature watches her repeat unfamiliar sounds and realizes that he can learn from the same lessons. At the first lesson, he already knows most of the words she learns. He pays attention for the few he has missed.",
+      "As the lessons go on, the creature thinks he is making faster progress than Safie. He says he can understand and imitate almost every word he hears while she still speaks haltingly. Yet when Felix reads to her from Volney’s Ruins of Empires, following the words turns out to be one part of following the book. The creature gives Felix’s detailed explanations the credit for making its meaning accessible to him. Whatever advantage he thinks he has over Safie in conversation, he still needs Felix to stop and explain.",
+      "There is something interesting about whose difficulty Felix can see. Safie is in the room with him, learning the language as he teaches her. The creature follows from outside, where Felix has no opportunity to notice whether a sentence has lost him. The passage gives us little detail about how Felix decides what to explain. It does tell us that the time he spends explaining the book to Safie reaches someone whose progress he has no way of measuring.",
+      "Imagine a new employee sitting in on a meeting about weekly orders. Someone projects a spreadsheet and points to a row marked pending. The new employee asks whether pending means the customer still owes the company something or the warehouse still owes the customer something. A colleague explains that a paid order can stay pending until the warehouse scans it out. She pulls up one order and shows where the payment appears and where the shipping confirmation will go. The answer takes a minute because the distinction lives in two places on the screen.",
+      "Across the table, someone who has worked there for a year has been counting every pending order as an unpaid one. He knows where to find the report and can put it together quickly. He may even have shown the new employee how to open it. Until he sees a paid order sitting in that row, he has little reason to suspect that he and his colleagues mean different things by a word they use every week. The new employee can ask because she knows the label is unfamiliar to her. His difficulty has been harder for him to see because the label looks so familiar.",
+      "Felix’s explanations give the creature room to think about what the book describes. By the end of the passage, he is trying to understand how people can be capable of both admirable conduct and terrible cruelty. He has gone from picking out repeated sounds at the cottage to grappling with a question that the history raises for him. The office example has more modest stakes, but it catches something of the surprise in his account. A person can keep up with the language, and even feel a little proud of keeping up, right until somebody takes the time to show what the words refer to."
+    ],
+    "question": "Can you remember an explanation meant for someone else that changed what you thought you already understood?",
+    "date": "2026-12-03",
+    "slug": "2026-12-03-the-lesson-felix-makes-possible-by-slowing-down",
+    "book_id": 84,
+    "book_title": "Frankenstein",
+    "author": "Mary Shelley",
+    "source_url": "https://www.gutenberg.org/ebooks/84",
+    "source_start": 363,
+    "source_end": 375,
+    "source_sha256": "06c37d2c52d208d3d81eb12c3b10b5edbd7728b73554325ddceadbe2fb427e77"
   }
 ]
