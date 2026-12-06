@@ -1236,5 +1236,30 @@
     "source_start": 81,
     "source_end": 85,
     "source_sha256": "57720f6886eefdc9eacf8d1a492cb38287ca6d6b2fb11c440bcfd9eaa593ded9"
+  },
+  {
+    "title": "What Elizabeth Hears When Lydia Says It Out Loud",
+    "summary": "Lydia’s insult at an inn makes Elizabeth recognize a judgment she once found easy to excuse in herself.",
+    "topic": "How hearing a familiar judgment expressed crudely can reveal what our own more careful phrasing allowed us to excuse",
+    "passage_index": 2,
+    "quote": "Elizabeth was shocked to think that, however incapable of such coarseness of _expression_ herself, the coarseness of the _sentiment_ was little other than her own breast had formerly harboured and fancied liberal!",
+    "paragraphs": [
+      "At an inn on the way home, Lydia Bennet has news she expects her sisters to enjoy. Mary King has gone to stay with her uncle in Liverpool, and Lydia announces that Wickham is now safe from marrying her. Elizabeth immediately turns the thought around. Mary is the one who is safe, she says, from a financially imprudent match. Jane hopes neither person was deeply attached. Lydia is certain Wickham never cared for Mary and treats her freckles as reason enough to wonder how anyone could.",
+      "The insult is careless enough that Elizabeth could easily have spent the rest of lunch thinking about Lydia’s manners. Instead, the narrator tells us she recognizes something of her own former attitude in what Lydia says. Elizabeth would never have put it that way. She had even thought of her earlier sentiment as generous. Hearing Lydia gives her a chance to consider how that sentiment might have sounded to someone who had very little reason to admire Wickham.",
+      "The sisters’ talk of safety makes that recognition easier to understand. For Lydia, Wickham is the person the story is about. Mary’s departure is good news because of what it frees him from, and Lydia can scarcely imagine that he ever took Mary seriously. Jane’s brief hope that neither of them is hurt gives Mary a place in the story again. From there, Lydia’s remark about her looks seems especially mean. An actual person might have been disappointed, and Lydia is busy explaining why that person could scarcely have mattered.",
+      "Imagine a group of friends deciding where to spend a weekend. One friend suggests a cheaper rental near the train, then goes quiet after everyone else settles on a house that costs twice as much. Later, someone says it will be easier if she skips the trip because she always makes money awkward. Another friend is embarrassed to hear this. Earlier that day, she had argued that the group should pick the place most people were excited about and give everyone room to decide for themselves. At the time, that had felt considerate.",
+      "There may be real reasons to prefer the more expensive house. Perhaps it sleeps everyone under one roof or is the only place with a kitchen big enough for the group. What the cruder remark brings out is how quickly both friends have learned to imagine the weekend without the woman who asked about the price. Giving her room to decide sounds gracious. It is easier to feel gracious when she is the one who has to explain why she cannot come, and everyone else can get on with planning dinner.",
+      "Elizabeth’s shock at the inn lasts only a sentence on the page. Lydia soon has everybody crammed into the carriage and is off on another story. That seems true to the way such moments happen. The person who said the embarrassing thing may already be talking about something else by the time it occurs to you that you made nearly the same allowance for yourself. What stays with Elizabeth in that instant is the memory of how fair her own judgment used to feel. Lydia’s words give her a version of it she can hear from across the table."
+    ],
+    "question": "When someone says something you would never put so bluntly, what might help you tell whether you disagree with their judgment or only with the way they said it?",
+    "date": "2026-12-06",
+    "slug": "2026-12-06-what-elizabeth-hears-when-lydia-says-it-out-loud",
+    "book_id": 1342,
+    "book_title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "source_url": "https://www.gutenberg.org/ebooks/1342",
+    "source_start": 1473,
+    "source_end": 1497,
+    "source_sha256": "81300b79e8a8d65ac530a97578417d06137e3bbc90622a10a65e5036183d2500"
   }
 ]
