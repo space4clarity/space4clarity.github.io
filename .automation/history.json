@@ -1261,5 +1261,30 @@
     "source_start": 1473,
     "source_end": 1497,
     "source_sha256": "81300b79e8a8d65ac530a97578417d06137e3bbc90622a10a65e5036183d2500"
+  },
+  {
+    "title": "What Walton Makes of a Cold Breeze",
+    "summary": "A cold breeze in St. Petersburgh lets Walton feel a little of the voyage he wants, and soon he is imagining a calm sea at the pole.",
+    "topic": "How a small, firsthand encounter with a place can make an imagined future there feel more certain",
+    "passage_index": 1,
+    "quote": "This breeze, which has travelled from the regions towards which I am advancing, gives me a foretaste of those icy climes. Inspirited by this wind of promise, my daydreams become more fervent and vivid.",
+    "paragraphs": [
+      "Robert Walton begins his letter to his sister Margaret with news he knows she wants. He has arrived safely in St. Petersburgh. She has had forebodings about his expedition, and he means to reassure her about his welfare. But as he describes walking through the city, the letter becomes an account of a pleasure he hopes she can share. A cold breeze touches his cheeks. He feels braced and delighted, and because the wind comes from the direction he intends to travel, he takes it as a little advance sample of the voyage.",
+      "The sample is cold, which makes what follows especially curious. Walton imagines sailing over a calm sea to a land of extraordinary beauty where snow and frost have vanished. He gives preceding navigators some credit for that picture, and he allows that his conjectures might prove false. Still, the breeze has done something their accounts alone could hardly do. For a moment the north is something he can feel on his skin. The future he pictures takes on some of the immediacy of the street he is actually walking down.",
+      "Later in the letter, Walton describes how he plans to keep warm while travelling by sledge. He has already adopted furs and points out the difference between walking on a deck and sitting still for hours. On this question, he pays close attention to how a change in circumstances alters the experience of cold. His account of the breeze works in almost the opposite direction. It carries his pleasure in a short walk forward into a setting where nearly every circumstance will be different. The same person can be quite exact about one stretch of a journey and let a sensation fill in much of the next.",
+      "Imagine spending a Saturday in a neighborhood where you might rent an apartment. You get off the bus, buy bread, and take it home warm under your arm. The walk from the bakery to the building takes five minutes. A place you knew mostly through floor plans suddenly feels like somewhere you could live. On the bus back, you start picturing a life in which you run errands on foot and have friends over more often. You may even find yourself imagining what you would cook for them.",
+      "The five-minute walk is a genuine discovery. So is how much you enjoyed it. It takes a little more imagination to picture buying groceries after work in the rain, or coming home late when the buses run less often. Those scenes may have less pull precisely because the Saturday walk gave you details you can recall without effort. The warmth of the bread is ready to hand. The feeling of waiting twenty minutes for a bus in the dark still has to be supplied.",
+      "Walton asks Margaret whether she understands his feeling just before he describes the breeze as a foretaste. There is something familiar in wanting another person to feel the moment that made a possibility click. If she could stand beside him on that street, she might understand his delight perfectly and still picture a very different sea. That leaves room for the breeze to matter in its own right. He has learned something about how glad he is to be heading north, and the letter lets Margaret hear that gladness while the voyage is still ahead of him."
+    ],
+    "question": "When a brief visit makes you want to live somewhere, which part of the day do you find yourself replaying, and which part of an ordinary week is hardest to picture?",
+    "date": "2026-12-07",
+    "slug": "2026-12-07-what-walton-makes-of-a-cold-breeze",
+    "book_id": 84,
+    "book_title": "Frankenstein",
+    "author": "Mary Shelley",
+    "source_url": "https://www.gutenberg.org/ebooks/84",
+    "source_start": 5,
+    "source_end": 23,
+    "source_sha256": "06c37d2c52d208d3d81eb12c3b10b5edbd7728b73554325ddceadbe2fb427e77"
   }
 ]
