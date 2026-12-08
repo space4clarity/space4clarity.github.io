@@ -1286,5 +1286,30 @@
     "source_start": 5,
     "source_end": 23,
     "source_sha256": "06c37d2c52d208d3d81eb12c3b10b5edbd7728b73554325ddceadbe2fb427e77"
+  },
+  {
+    "title": "The Loan Lydgate Is Surprised to Be Glad Of",
+    "summary": "Lydgate’s relief at getting a loan shows him how much his feelings about owing someone have changed since he needed the money.",
+    "topic": "How the relief of receiving help can reveal a change in what we are willing to owe someone",
+    "passage_index": 2,
+    "quote": "the thought of that contrast in himself which a few months had brought—that he should be overjoyed at being under a strong personal obligation—that he should be overjoyed at getting money for himself from Bulstrode.",
+    "paragraphs": [
+      "When Bulstrode offers to lend him a thousand pounds, Lydgate immediately starts counting what the money will make possible. He can pay all his debts and have a little left over. He can cut back on spending at home and give his medical practice time to improve. While Bulstrode writes the check, Lydgate turns toward the window and thinks about the life he might still have. The loan gives him a way to picture next month without the same bills waiting for him.",
+      "Lydgate has an explanation for why Bulstrode, who refused him the day before, has changed his mind. He knows the banker can be generous, and the offer fits that side of his character. On the ride home, Lydgate is eager to tell Rosamond the news and get cash to pay one of his creditors. Then something about his own pleasure troubles him. A few months earlier, apparently, he would have been surprised to find himself so happy at the prospect of owing Bulstrode anything.",
+      "The check comes with a request for a written promise to repay it. Lydgate’s unease seems to reach beyond that promise. He thinks of the loan as a personal obligation, which suggests a question about how he will feel the next time he sees Bulstrode, even if every payment is on time. The passage gives that thought only a moment on the road. Lydgate has a creditor to pay, and getting there sooner still matters.",
+      "Imagine your car needs a repair you can’t cover until next month. A coworker offers to lend you enough to get it back from the shop. You’ve always liked being able to turn down this coworker’s requests to swap shifts with a simple answer. At the repair counter, though, it feels wonderful to be able to say yes to the mechanic. You can get to work tomorrow and pick up your kid on time. You might be halfway home before it occurs to you how different the next request to swap shifts could feel.",
+      "The coworker may expect exactly what you agreed to pay back, on exactly the date you agreed to pay it. They might have offered because they remember what it costs to go a week without a car. Even so, when they ask about Saturday, you may hear yourself start explaining why you’re busy when a simple answer used to feel sufficient. The difference can show up entirely on your side of the conversation. It may even feel good to say yes and have some way to return the favor.",
+      "Eliot gives the reader a reason to pay attention to that change. After Lydgate leaves, the narration tells us that Bulstrode wants his good will and scarcely takes stock of how much that desire has influenced him. Lydgate has no access to those thoughts. What he can see, for a moment, is that relief has made an obligation welcome that once would have made him hesitate. The money really does give him room to act again. How freely he will feel able to act around the man who gave it to him is still an open question."
+    ],
+    "question": "After someone helps you out of a bind, how would you tell whether saying yes to their next request feels like a pleasure or something you owe?",
+    "date": "2026-12-08",
+    "slug": "2026-12-08-the-loan-lydgate-is-surprised-to-be-glad-of",
+    "book_id": 145,
+    "book_title": "Middlemarch",
+    "author": "George Eliot",
+    "source_url": "https://www.gutenberg.org/ebooks/145",
+    "source_start": 4063,
+    "source_end": 4077,
+    "source_sha256": "23640c07fcad3eecf144073fab9f2452beb4735271becb179fdd2ac9f61eca75"
   }
 ]
