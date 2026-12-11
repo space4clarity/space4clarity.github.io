@@ -1336,5 +1336,30 @@
     "source_start": 117,
     "source_end": 125,
     "source_sha256": "57720f6886eefdc9eacf8d1a492cb38287ca6d6b2fb11c440bcfd9eaa593ded9"
+  },
+  {
+    "title": "Elizabeth Is Waiting for Darcy to Cross the Room",
+    "summary": "At the Bennets’ dinner, Elizabeth gives Darcy a private test whose outcome depends on a crowded coffee table and a game of whist.",
+    "topic": "How a private test of someone’s interest can give ordinary obstacles the weight of a deliberate choice",
+    "passage_index": 0,
+    "quote": "the ladies had crowded round the table, where Miss Bennet was making tea, and Elizabeth pouring out the coffee, in so close a confederacy, that there was not a single vacancy near her which would admit of a chair.",
+    "paragraphs": [
+      "Elizabeth Bennet spends dinner too far from Mr. Darcy to hear what he says to her mother. She can see that they speak seldom and formally, which makes her wish all the more for a conversation of her own. She wants him to know that someone in the family is aware of his kindness and grateful for it. She has also refused him once, and now she cares a great deal whether he seeks her out. By the time the gentlemen are due to join the ladies, she has privately decided to give him up for good if he fails to come to her.",
+      "Then there is the problem of where to put a chair. Jane is making tea, Elizabeth is pouring coffee, and the ladies have crowded around them. One girl moves even closer, pleased at the idea of keeping the men from breaking up their group. Elizabeth thinks Darcy looks as though he might come over, but he goes to another part of the room. Austen gives the reader the furniture, the coffee, and the girl’s small act of solidarity. Each helps determine what happens in a moment Elizabeth had set aside for Darcy to show her what he feels.",
+      "Darcy does eventually come back with his cup. Elizabeth asks about his sister, and when the answers run out, he stands near her in silence for several minutes. There is room to wonder what he hoped would happen in those minutes. Elizabeth thinks he might find something more to say if he wants to talk, but she has already tried two questions and can think of nothing else herself. When the girl whispers to her again, Darcy leaves. Later Mrs. Bennet recruits him for whist, and the evening passes with the two of them at different tables.",
+      "Elizabeth keeps looking for a moment in which Darcy can act entirely on his own wishes. The dinner party supplies moments in which he can return a cup, answer a question, stand among people who are already talking, or take a place at cards when his hostess asks. Any one of those actions could carry some feeling. Each also has a perfectly ordinary explanation available to anybody watching. Even when Darcy stands close by, the sign Elizabeth is waiting for remains hard to recognize.",
+      "Suppose two friends have drifted apart and will both be at a mutual friend’s birthday dinner. One arrives hoping the other will ask to sit together. It would be a small gesture, and precisely because it is small, it seems fair to give it some weight. But the host waves the second friend toward a free seat, somebody asks about the drive over, and a late arrival squeezes into the remaining space. The first friend goes home remembering that there was a whole evening in which the other could have come over. The other might remember one brief chance to talk, when they were both reaching for their coats.",
+      "There is a reason to want the invitation to come unprompted. At the birthday dinner, asking the friend to sit together might answer whether they are willing, while leaving open whether they had also been hoping for it. Elizabeth wants something similarly particular from Darcy, and her earlier refusal makes it easy to see why she would hesitate to ask for it. What makes her private deadline so painful is how much it asks a single evening to settle. By the time Darcy’s carriage comes, she knows he returned his cup himself and stayed beside her for a while. She still has to decide how much of the evening to count as his answer."
+    ],
+    "question": "When you’re waiting for someone else to make the first move, what would count as a fair chance for them to make it?",
+    "date": "2026-12-11",
+    "slug": "2026-12-11-elizabeth-is-waiting-for-darcy-to-cross-the-room",
+    "book_id": 1342,
+    "book_title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "source_url": "https://www.gutenberg.org/ebooks/1342",
+    "source_start": 2160,
+    "source_end": 2190,
+    "source_sha256": "81300b79e8a8d65ac530a97578417d06137e3bbc90622a10a65e5036183d2500"
   }
 ]
