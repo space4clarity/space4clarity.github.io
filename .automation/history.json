@@ -1389,5 +1389,34 @@
     "source_start": 130,
     "source_end": 138,
     "source_sha256": "06c37d2c52d208d3d81eb12c3b10b5edbd7728b73554325ddceadbe2fb427e77"
+  },
+  {
+    "title": "Fred Can Pay the Money Back. Alfred Will Only Be Fifteen Once.",
+    "summary": "In Middlemarch, Mrs. Garth puts a date to a family expense that Fred Vincy believes he can make good whenever he has the money.",
+    "topic": "How the timing of a repayment can determine whether it restores the opportunity someone saved for",
+    "passage_index": 0,
+    "quote": "But boys cannot well be apprenticed ultimately: they should be apprenticed at fifteen.",
+    "paragraphs": [
+      "Mrs. Garth has put aside ninety-two pounds to get her son Alfred started in a trade. Now she has to give the money to her husband to cover a debt of Fred Vincy’s. Even that considerable sum will come up short. She reckons that her daughter Mary must have saved twenty pounds out of her salary by now, and she counts on getting those too.",
+      "Fred has been miserable about what the Garths will think of him. As he listens to Mrs. Garth work out where the money will come from, it dawns on him what he’s doing to two women who have spent a long time saving it. He stammers out a promise to pay every penny back. He does need a little latitude about when.",
+      "Mrs. Garth supplies the one piece of information that makes his promise so inadequate. In her judgment, fifteen is the age for Alfred to begin an apprenticeship. Fred can leave the date of repayment open as long as his circumstances require. Alfred is going to keep getting older in the meantime.",
+      "There’s a lovely precision to the way Mrs. Garth picks up the last word of Fred’s promise and tries it out in a sentence about her son. It sounds absurd there. And yet it’s easy to see how Fred could have got all the way to the end of his sentence feeling that he was offering the strongest assurance he could honestly give.",
+      "Suppose a friend borrows your car for a few days while hers is in the shop. You work from home and can walk to the grocery store. You’ve agreed that she’ll bring it back Friday evening because you’re planning to drive up to see your sister on Saturday. On Friday afternoon the garage tells her it’ll be Monday before the part comes in.",
+      "Your friend asks if she can keep the car over the weekend. In exchange, she offers to lend you hers for a whole week once it’s running again. She remembers how much you liked driving it last summer, especially on the highway. It’s a generous offer by any reckoning of the days you’ll each get behind the wheel.",
+      "What she may have forgotten, if she ever knew, is that your sister works weekends. She traded shifts to get this Saturday off, and the two of you have tickets for an afternoon game. You could probably sell the tickets. It took three months to find a Saturday.",
+      "There’s an awkward little calculation to make here about how much of that story to tell. You might feel faintly ridiculous explaining the intricacies of your sister’s work schedule to a friend who needs a way to get to her own job. Yet until she hears about the shift trade, she has every reason to think you can make the drive just as easily next week.",
+      "Back in the Garth household, Mrs. Garth already has an idea for getting Alfred started. Caleb will have to teach the boy himself. She even knows where her husband might find some time for lessons, given how much work he does for other people free of charge. It’s quite possible Alfred would learn a great deal from a man who knows as much about land and building as Caleb does.",
+      "That prospect makes the loss a little harder to reckon. If Caleb turns out to be a wonderful teacher and Fred eventually repays the full amount, the Garths may have trouble saying what, exactly, they’re still owed. They’ll have had to rearrange their working lives to give Alfred something close to what those ninety-two pounds could have bought him at fifteen."
+    ],
+    "question": "When you’ve had to wait for someone to give something back, what did you have to rearrange in the meantime that they may never have known about?",
+    "date": "2026-12-13",
+    "slug": "2026-12-13-fred-can-pay-the-money-back-alfred-will-only-be-fifteen-once",
+    "book_id": 145,
+    "book_title": "Middlemarch",
+    "author": "George Eliot",
+    "source_url": "https://www.gutenberg.org/ebooks/145",
+    "source_start": 1473,
+    "source_end": 1491,
+    "source_sha256": "23640c07fcad3eecf144073fab9f2452beb4735271becb179fdd2ac9f61eca75"
   }
 ]
