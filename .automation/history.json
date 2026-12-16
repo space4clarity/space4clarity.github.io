@@ -1474,5 +1474,35 @@
     "source_start": 1842,
     "source_end": 1868,
     "source_sha256": "81300b79e8a8d65ac530a97578417d06137e3bbc90622a10a65e5036183d2500"
+  },
+  {
+    "title": "The Leak Walton Barely Thinks Worth Mentioning",
+    "summary": "In a letter meant to reassure his sister, Walton gives her a small glimpse of what a life at sea has taught him to leave out.",
+    "topic": "How experience changes what we consider worth reporting to someone who cares about us",
+    "passage_index": 2,
+    "quote": "One or two stiff gales and the springing of a leak are accidents which experienced navigators scarcely remember to record, and I shall be well content if nothing worse happen to us during our voyage.",
+    "paragraphs": [
+      "Walton has a chance to get a letter home to his sister Margaret. A merchant ship is heading back to England, and he writes in haste to let her know that he’s safe and making good progress. He has very little to report. There have been a couple of rough spells of weather, give or take one, and at some point his ship sprang a leak.",
+      "It would be interesting to know how far Margaret gets into the next sentence before her eyes travel back up the page to the leak.",
+      "Walton has already explained how to take this piece of news. Sailors with experience can barely remember to put such incidents down on paper. He seems pleased enough with the voyage so far to wish for more of the same. And he’s in a much better position than his sister to judge how much trouble the leak gave them. He was there.",
+      "What he leaves out is just about everything that might allow Margaret to share his good opinion of the situation. We get no sense of how much water came in, how long it took to find the trouble, or how easily the crew put it right. We do learn quite a bit about the warmth of the wind blowing him toward his destination. That came as a pleasant surprise.",
+      "Surprise seems to have a good deal to do with what earns a place in Walton’s letter. There’s a little pleasure in discovering that the air this far north can feel so good, and he can give Margaret some of that pleasure by describing it. With the leak, he has to reach back across a considerable stretch of experience to imagine what might be news to her. It’s possible he’s made just such an effort in mentioning it at all.",
+      "Suppose your father has come home from the hospital and you’re spending the first week with him. Your brother lives several hours away. Each evening you talk for a few minutes about how Dad’s getting along, and by Thursday you have the pleasure of reporting that he made his own breakfast and complained about the way you’d rearranged the kitchen.",
+      "Toward the end of the call you happen to mention that Dad got dizzy again on the way to the bathroom. Your brother wants to know what you mean by again.",
+      "By now you’ve had several chances to see what happens when your father gets up too quickly. You were there on Monday when he had to sit back down on the edge of the bed. You spoke to the nurse about it that afternoon. You know how long it usually takes him to feel steady enough to walk down the hall. On Thursday you were especially interested in whether he’d make it all the way to the kitchen and get out the frying pan.",
+      "Your brother has just learned in the space of a few seconds that his father gets dizzy and that it’s happened often enough to be familiar to you. He might reasonably wonder what else has become familiar since Sunday. You might find that a little hard to take after four evenings of going over the day with him in some detail.",
+      "There’s a peculiar difficulty in giving someone regular news. With each passing day you get better at picking out the small departures from yesterday that tell you how things are going. Meanwhile, the person on the other end of the phone may still be trying to picture yesterday.",
+      "Walton closes his letter with an assurance that he’ll be prudent for Margaret’s sake as well as his own. Perhaps she knows her brother well enough to feel easy about the leak. Still, a few words about what the sailors did when they discovered it might have given her something quite comforting to picture the next time she thought of him out there among the ice."
+    ],
+    "question": "When you tell someone that a day went about as usual, how much of that day have they ever had a chance to picture?",
+    "date": "2026-12-16",
+    "slug": "2026-12-16-the-leak-walton-barely-thinks-worth-mentioning",
+    "book_id": 84,
+    "book_title": "Frankenstein",
+    "author": "Mary Shelley",
+    "source_url": "https://www.gutenberg.org/ebooks/84",
+    "source_start": 35,
+    "source_end": 59,
+    "source_sha256": "06c37d2c52d208d3d81eb12c3b10b5edbd7728b73554325ddceadbe2fb427e77"
   }
 ]
