@@ -1561,5 +1561,34 @@
     "source_start": 425,
     "source_end": 431,
     "source_sha256": "57720f6886eefdc9eacf8d1a492cb38287ca6d6b2fb11c440bcfd9eaa593ded9"
+  },
+  {
+    "title": "Is Wanting a Friend to Stay a Good Enough Reason?",
+    "summary": "Elizabeth and Darcy disagree about whether a friend who wants us to change our plans owes us an argument for doing it.",
+    "topic": "How a friend’s desire for our company can count as a reason to change a small plan, even when the original plan still makes sense",
+    "passage_index": 2,
+    "quote": "A regard for the requester would often make one readily yield to a request, without waiting for arguments to reason one into it.",
+    "paragraphs": [
+      "Mr. Bingley has made the mistake of telling Mrs. Bennet how quickly he could leave Netherfield if he decided to go. He thinks he could be off in five minutes. By evening, Mr. Darcy has given the matter enough thought to furnish Bingley with a horse, put him in the act of mounting it, and supply a friend who could get him to stay another week just by asking.",
+      "Elizabeth thinks Darcy has paid Bingley a handsome compliment. How sweet a temper he must have to be so easily persuaded to stay. Bingley appreciates her generosity, though he feels fairly sure Darcy meant something quite different by it. Soon Elizabeth and Darcy are deep in an argument about what a person of good sense ought to do beside this imaginary horse.",
+      "Darcy points out that the friend has offered no grounds whatever for postponing the journey. Elizabeth thinks he’s leaving out the considerable influence of affection. She’s willing to let Bingley’s particular case go. What interests her is the ordinary occasion when a friend asks us to change a plan of very little consequence. Would Darcy really think less of us for agreeing on the spot?",
+      "There’s a small difficulty here that seems worth lingering over. Suppose Bingley has been looking forward to getting home. His friend could spend half an hour explaining how much pleasanter the ride would be next week and fail to convince him of a single advantage in waiting. Yet the discovery that his friend would like another week of his company might give him a perfectly good reason to unpack.",
+      "Part of the pleasure of Elizabeth’s position, as I understand it, is how little ingenuity it requires of the person doing the asking. A friend can admit to wanting you around and leave it at that.",
+      "Imagine you’ve gone over to a friend’s apartment for supper on a Friday evening. You’ve helped dry the dishes, and you’re getting your coat when your friend asks if you’ll stay for another cup of tea. You’d planned to pick up a few groceries on the way home while the store was quiet. Tomorrow morning the place will be full of people steering carts around the produce aisle.",
+      "Your friend might try to sell you on the lovely fresh bread you could get in the morning. Now you’re in the peculiar position of explaining that the bakery counter opens too late to do you much good. You could go quite a few rounds like this, each of you getting better acquainted with the hours of the various departments at the grocery store.",
+      "It might make a difference to learn that your friend has enjoyed having the kitchen to yourselves for once and would like to sit there a little longer. The crowd tomorrow will be every bit as tiresome as you expect. You may even find yourself thinking about it with some irritation while you wait for the kettle to boil.",
+      "Darcy wants to know exactly how important the request is and how close the two friends are. Bingley makes fun of him for wanting particulars, but a week is a long time to stay in somebody’s house. Even an extra half hour over tea can feel expensive if you’re usually the one who rearranges Saturday morning. Elizabeth gets to make her appealing case partly because she can stipulate that the matter is small.",
+      "What’s especially easy to miss at the apartment door is that the person with a hand on the coat already knows what the change of plan will cost. The one piece of information the friend in the kitchen can supply with any authority is how much pleasure it would give them if the coat went back on its hook."
+    ],
+    "question": "When you’d like a friend to stay a little longer, how easy is it to tell them that without trying to make a case for why it would suit them too?",
+    "date": "2026-12-19",
+    "slug": "2026-12-19-is-wanting-a-friend-to-stay-a-good-enough-reason",
+    "book_id": 1342,
+    "book_title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "source_url": "https://www.gutenberg.org/ebooks/1342",
+    "source_start": 538,
+    "source_end": 566,
+    "source_sha256": "81300b79e8a8d65ac530a97578417d06137e3bbc90622a10a65e5036183d2500"
   }
 ]
