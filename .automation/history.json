@@ -1590,5 +1590,34 @@
     "source_start": 538,
     "source_end": 566,
     "source_sha256": "81300b79e8a8d65ac530a97578417d06137e3bbc90622a10a65e5036183d2500"
+  },
+  {
+    "title": "Why Victor Slows Down on the Way Home",
+    "summary": "Hurrying home after his brother’s murder, Victor begins to wonder what else has changed in the nearly six years he’s been away.",
+    "topic": "How a family emergency can bring home the extent of our absence from the ordinary life we hope to step back into",
+    "passage_index": 1,
+    "quote": "One sudden and desolating change had taken place; but a thousand little circumstances might have by degrees worked other alterations, which, although they were done more tranquilly, might not be the less decisive.",
+    "paragraphs": [
+      "Victor Frankenstein is in such a hurry to get home that when his friend Henry asks what he intends to do, Victor enlists him on the spot to go order the horses. A letter from his father has just brought word that William, Victor’s little brother, has been murdered. Yet as Victor gets closer to Geneva, he begins to slow down.",
+      "His father has given him a particular reason to hurry. Elizabeth let William wear a valuable family miniature on the evening he died. The picture is missing, and the family suspects the murderer wanted it. Elizabeth blames herself for giving it to the boy. In his letter, Victor’s father puts considerable faith in his son’s ability to comfort her.",
+      "Victor wants very much to get there and do what he can. Then he starts passing through places he knew growing up. It’s been nearly six years since he last saw them. Along this familiar stretch of road, it occurs to him how little he knows about what to expect when he arrives.",
+      "There’s something curious about the weight Victor gives to the small changes that might have taken place back home. He allows that, taken together, they could be as decisive as the terrible news he’s just received. He can’t name a single thing he’s afraid of. For all he knows, the household still runs much as it did when he left.",
+      "His father seems quite sure of Victor’s place in that household. He knows which member of the family needs Victor most and what good his arrival will do her. It’s possible to hear a little of what makes the last few miles so difficult in the confidence of that welcome. How much of the daily acquaintance that once made it easy to comfort someone can you count on picking up again at the door?",
+      "Suppose you fly home because your dad has fallen and broken his hip. On the plane you work out how long you can stay and which days you can drive him to appointments. You know he likes to get errands over with early. You figure you’ll take the first appointment of the day and go out for breakfast afterward, an old pleasure of his.",
+      "Your sister picks you up at the airport. Somewhere along the drive she mentions that these days it takes him a good two hours to get going in the morning. And if you’re thinking of taking him out, he’s given up on the diner. He has trouble following a conversation there once the tables start filling up.",
+      "You could have talked to him every Sunday for years without learning either of those things. What occasion would he have had to mention how long it takes him to get dressed? You might even know quite a bit about the friend he meets for breakfast every week without ever having heard that they now eat at the friend’s kitchen table.",
+      "It would be easy enough to book a later appointment. What might take a little longer to get used to is having to consult your sister about how to give your own dad a morning he’d enjoy. Perhaps you’d been looking forward to giving her a few days off from having to think about things like that.",
+      "Shelley leaves Victor on the road for a moment, still trying to imagine what could have happened in his absence. Somewhere ahead of him is a family who’ve had nearly six years to get used to each small change as it came along. He’ll be meeting them all in one afternoon."
+    ],
+    "question": "If someone close to you came home to help tomorrow, what ordinary part of your day would they be surprised to find had changed?",
+    "date": "2026-12-20",
+    "slug": "2026-12-20-why-victor-slows-down-on-the-way-home",
+    "book_id": 84,
+    "book_title": "Frankenstein",
+    "author": "Mary Shelley",
+    "source_url": "https://www.gutenberg.org/ebooks/84",
+    "source_start": 198,
+    "source_end": 222,
+    "source_sha256": "06c37d2c52d208d3d81eb12c3b10b5edbd7728b73554325ddceadbe2fb427e77"
   }
 ]
