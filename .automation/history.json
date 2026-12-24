@@ -1704,5 +1704,33 @@
     "source_start": 2467,
     "source_end": 2493,
     "source_sha256": "81300b79e8a8d65ac530a97578417d06137e3bbc90622a10a65e5036183d2500"
+  },
+  {
+    "title": "Why Victor Blames Himself When the Ghosts Fail to Appear",
+    "summary": "Young Victor’s attempts to summon spirits raise a tricky question about how a beginner can tell whether the instructions are any good.",
+    "topic": "How a beginner’s reasonable doubts about their own skill can give a teacher’s promises an unusually long life",
+    "passage_index": 2,
+    "quote": "if my incantations were always unsuccessful, I attributed the failure rather to my own inexperience and mistake than to a want of skill or fidelity in my instructors.",
+    "paragraphs": [
+      "Young Victor Frankenstein has been trying to raise ghosts and devils. The authors he studies have been generous with their promises about what a student of their work can accomplish. So far, despite his best efforts, Victor has yet to get a single spirit to appear. He thinks he knows where he’s going wrong. He’s new at this.",
+      "There’s something funny about the matter-of-fact way Victor reports the failure of his incantations, tucked in among the other disappointments of his early education. It’s easy to picture a conscientious boy going back over the directions to see if he’s missed a step. And given what Victor believes about the men who wrote those directions, going back over them makes good sense.",
+      "He’s already considered the accomplishments of some of the most distinguished scholars he knows of and come away disappointed by how much they still have to learn. The authors he’s discovered claim to have gone considerably further. Victor takes them at their word. By the time he tries an incantation, the one person involved whose qualifications are in any doubt is the boy performing it.",
+      "What makes his predicament interesting is that he’s quite right about his inexperience. He’s largely on his own in the subjects that interest him most. He’s trying to make sense of theories that, by his later account, frequently contradict one another. He has excellent grounds for suspecting he’s made a mistake on any given attempt. Those grounds will be just as good tomorrow.",
+      "Suppose you’ve decided to learn to bake bread. You find a video in which a baker turns a wet, shaggy lump of dough into a smooth ball with a few deft movements of her hands. You weigh the ingredients, follow along at half speed and end up with most of the dough stuck to your fingers. You have to get somebody else to turn on the kitchen tap.",
+      "On your first try, you might reasonably guess that you need practice handling wet dough. By the fourth loaf, you’ve learned to keep a little water handy for your fingers. You can get the dough off the counter in one piece. It still spreads almost to the edges of the baking sheet, and you’re beginning to wonder how many Saturdays it takes to get the hang of this.",
+      "Now suppose a friend who bakes regularly comes over to watch. Halfway through weighing out the flour, she asks to see the bag. The baker in the video uses a strong bread flour. You’ve been using a softer flour that takes up considerably less water. The recipe on the screen simply calls for flour.",
+      "It would be hard to arrive at that explanation by watching the baker’s hands any more closely. And there’s a small complication here. All that practice really has improved your technique. Each time you manage a little better, you have fresh reason to think you’re getting closer to making the recipe work as written.",
+      "Victor has an even harder time of it. His instructors are books, and he knows of few other people acquainted with the treasures he’s found in them. Who could he ask to come over and try an incantation alongside him? There’s a peculiar loneliness in being the only person whose work is available for inspection. Victor can go over every move he made. He has only the authors’ word for what happened when they tried it."
+    ],
+    "question": "When you’re learning something on your own, what would give you enough reason to question the instructions while you’re still making plenty of mistakes yourself?",
+    "date": "2026-12-24",
+    "slug": "2026-12-24-why-victor-blames-himself-when-the-ghosts-fail-to-appear",
+    "book_id": 84,
+    "book_title": "Frankenstein",
+    "author": "Mary Shelley",
+    "source_url": "https://www.gutenberg.org/ebooks/84",
+    "source_start": 96,
+    "source_end": 106,
+    "source_sha256": "06c37d2c52d208d3d81eb12c3b10b5edbd7728b73554325ddceadbe2fb427e77"
   }
 ]
