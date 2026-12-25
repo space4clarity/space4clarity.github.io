@@ -1732,5 +1732,33 @@
     "source_start": 96,
     "source_end": 106,
     "source_sha256": "06c37d2c52d208d3d81eb12c3b10b5edbd7728b73554325ddceadbe2fb427e77"
+  },
+  {
+    "title": "Now That the Job Pays, Who Should Get It?",
+    "summary": "The prospect of a salary for the infirmary chaplain raises an awkward question about what the directors owe the man who has done the work for years for free.",
+    "topic": "How the arrival of money can reopen the question of who gets to do a job that someone has long done for free",
+    "passage_index": 0,
+    "quote": "Farebrother has been doing the work—what there was—without pay, and if pay is to be given, it should be given to him.",
+    "paragraphs": [
+      "Mr. Hawley comes into a gathering of the infirmary directors in Middlemarch with his whip still in his hand and very little patience for the speech in progress. The directors are going to give their chaplain a salary. For years Mr. Farebrother has attended to the duties of the office for free. Now that the work is worth paying somebody to do, several gentlemen would like to give it to Mr. Tyke.",
+      "Hawley thinks the whole business stinks. What makes his defense of Farebrother especially interesting is how little he claims for the work itself. Even in the middle of an angry speech on his friend’s behalf, he makes a small allowance for the possibility that there was very little for Farebrother to do.",
+      "Later, when Mr. Larcher suggests that Farebrother will spend as little time at the infirmary as he can get away with, Hawley finds a good word to put in for short visits. Sick people have a limited appetite for preaching. He turns to the doctors for support, and just then some more gentlemen arrive. It would have been interesting to hear what the doctors had to say.",
+      "There’s a fair case for taking a fresh look at the job. Mr. Thesiger thinks a chaplain has a considerable opportunity to influence the people in his care, and he knows enough about Tyke’s other duties to believe he could give the infirmary plenty of time. It’s quite possible to see why Thesiger wants his friend appointed. It’s also easy to see why Hawley keeps reminding everyone that the job is already occupied.",
+      "Suppose a neighborhood association gets a grant to pay someone to run its Saturday food pantry. For three years, a volunteer has picked up the key on Friday evenings, found people to cover the early shift, and stayed after closing to count what’s left on the shelves. She helped put together the figures for the grant application. At the meeting to celebrate the good news, somebody volunteers to write a job posting.",
+      "It might take her a minute to catch up. All through the months of waiting to hear about the grant, she’s been figuring out whether the pay would let her give up a shift at her other job. She may even have told the committee how much easier that would make things on Saturdays. Apparently everyone else understood that conversation as useful information about how much to offer.",
+      "There are good reasons to advertise the opening. Plenty of people who could run a pantry have never been in a position to give away their Saturdays. If the only way to get the paid job is to have done it for free for three years, those people are out of the running before they hear about it.",
+      "Still, imagine sitting down to write the posting. The committee wants someone who knows the suppliers, can estimate how much bread to order for a holiday weekend, and gets along well with the custodian who lets them use the school cafeteria. They know how much those things matter because of the woman who’ll be there this Saturday. Will they ask her to show the new person around?",
+      "Hawley’s little qualification about the amount of work Farebrother has done begins to seem quite generous to me. He can afford to concede the point because he thinks the directors already owe Farebrother some consideration. It would be a peculiar position to find yourself in, after years of making a job look manageable, to have to persuade the people you’ve been doing it for that it was a substantial undertaking all along."
+    ],
+    "question": "If you were on the pantry committee, what would you feel you owed the volunteer before you put together a job posting?",
+    "date": "2026-12-25",
+    "slug": "2026-12-25-now-that-the-job-pays-who-should-get-it",
+    "book_id": 145,
+    "book_title": "Middlemarch",
+    "author": "George Eliot",
+    "source_url": "https://www.gutenberg.org/ebooks/145",
+    "source_start": 1143,
+    "source_end": 1161,
+    "source_sha256": "23640c07fcad3eecf144073fab9f2452beb4735271becb179fdd2ac9f61eca75"
   }
 ]
