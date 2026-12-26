@@ -1760,5 +1760,33 @@
     "source_start": 1143,
     "source_end": 1161,
     "source_sha256": "23640c07fcad3eecf144073fab9f2452beb4735271becb179fdd2ac9f61eca75"
+  },
+  {
+    "title": "Does an Hour of Reading Belong to Your Creditors?",
+    "summary": "Thoreau imagines a reader who owes money for dinner and may feel obliged to account for the hour spent reading his book, too.",
+    "topic": "How owing money can give someone else an apparent claim on the hours we have available to earn it back",
+    "passage_index": 0,
+    "quote": "and have come to this page to spend borrowed or stolen time, robbing your creditors of an hour.",
+    "paragraphs": [
+      "Early in Walden, Henry David Thoreau takes a guess at what some of his readers owe. There’s the bill for dinners they’ve already eaten. There’s the cost of a coat and a pair of shoes, possibly worn out by now. Then he adds an item to the account that even a reader with a pretty good idea of how much trouble they’re in might have overlooked. There’s the hour they’ve just spent with him.",
+      "It’s a peculiar accusation for an author to make. Thoreau has gone to considerable trouble to get somebody to sit down and read these pages. Now that he has a reader’s attention, he raises the possibility that the reader has come by it dishonestly. And if the hour belongs to a creditor, what does that make the fellow who’s been enjoying the use of it?",
+      "It’s hard to tell how much of the accusation Thoreau means us to take seriously. He has some genuinely harsh things to say about the lengths people will go to for a chance to earn money. He also seems keenly aware of how exhausting it is to keep trying to get somebody to give you work while promising somebody else that you’ll soon have the money to pay up.",
+      "What interests me is how little it takes to make the charge of theft sound plausible. All you have to do is imagine that the reader could have earned something in that hour. Once you’ve done that, the creditor appears to be out a little money every time the reader turns a page.",
+      "Suppose your sister lent you $1,200 to get your car fixed. You agreed to pay her $100 on the first of each month, and for four months you’ve done just that. One Friday afternoon a coworker offers you a Saturday shift. After taxes, you could probably get a whole month ahead on the loan. You had planned to spend Saturday fishing.",
+      "You might well take the shift. Perhaps your sister has a big expense coming up, and you’d enjoy being able to send her twice what she expects. But suppose you turn it down. On Sunday she calls to see how your weekend went, and halfway through telling her about the fish you caught, you begin to wonder whether you ought to mention that you had a chance to work.",
+      "What would you be disclosing, exactly? Your sister knows you get Saturdays off. She might even have lent you the cooler. The one piece of news that could make the day seem extravagant is that somebody offered to buy it from you for a hundred dollars.",
+      "There’s a difficulty here for anyone who takes seriously what it cost the other person to make the loan. Maybe your sister picked up extra shifts herself to put that money away. It would be easy enough to point to the agreement you made in the first place. It might be considerably harder to enjoy a morning on the water if you knew she was spending hers at work.",
+      "Thoreau leaves his reader in an odd position. By the time you get to his estimate of what you’ve cost your creditors, you’ve already spent some of the hour. You could close the book and see about earning a little money. And if there happens to be plenty of work available, you could find yourself waiting until the coat and shoes are paid off to find out what else he has to say."
+    ],
+    "question": "If you were the sister who made the loan, how much would you want to know about the Saturdays it could have been paid back sooner?",
+    "date": "2026-12-26",
+    "slug": "2026-12-26-does-an-hour-of-reading-belong-to-your-creditors",
+    "book_id": 205,
+    "book_title": "Walden",
+    "author": "Henry David Thoreau",
+    "source_url": "https://www.gutenberg.org/ebooks/205",
+    "source_start": 22,
+    "source_end": 30,
+    "source_sha256": "57720f6886eefdc9eacf8d1a492cb38287ca6d6b2fb11c440bcfd9eaa593ded9"
   }
 ]
