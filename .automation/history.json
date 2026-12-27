@@ -1788,5 +1788,33 @@
     "source_start": 22,
     "source_end": 30,
     "source_sha256": "57720f6886eefdc9eacf8d1a492cb38287ca6d6b2fb11c440bcfd9eaa593ded9"
+  },
+  {
+    "title": "Would Jane Bennet Trust Caroline All Over Again?",
+    "summary": "Jane admits that Elizabeth was right about Caroline Bingley, yet she has a good reason for defending the judgment she made when they first became friends.",
+    "topic": "How a disappointing outcome can make an earlier decision to trust someone look less reasonable than it was",
+    "passage_index": 0,
+    "quote": "But, my dear sister, though the event has proved you right, do not think me obstinate if I still assert that, considering what her behaviour was, my confidence was as natural as your suspicion.",
+    "paragraphs": [
+      "For two weeks in London, Jane Bennet has stayed home every morning in case Caroline Bingley comes to visit. Every evening she has found a fresh excuse for Caroline’s absence. When Caroline finally does come, she stays so briefly and seems to take so little pleasure in the visit that Jane decides she’s had enough of the acquaintance.",
+      "In a letter to Elizabeth, Jane concedes that her sister was right about how little Caroline cared for her. Then she makes a rather startling prediction. Given the same circumstances, she’s quite sure she’d be taken in again.",
+      "Jane has a particular detail to offer in her defense. As she remembers it, every step toward a closer friendship came from Caroline. Jane puzzles over what could have prompted all those overtures. Whatever Caroline had in mind, it seems fair to wonder how often someone would have to seek out Jane’s company before Jane could reasonably conclude that she enjoyed it.",
+      "There’s plenty in the account of those London mornings to make a reader wish Jane had caught on a little sooner. Austen gives us a lovely sense of how much work it takes to keep believing in Caroline. By evening Jane has used up the previous day’s excuse and has to come up with another one. But how far back would we go in revising Jane’s judgment? All the way to the first time she accepted an invitation?",
+      "Suppose a parent you’ve gotten friendly with at school suggests taking turns picking up the kids on Thursdays. You’ve known each other for a few months. On three occasions when you’ve had to work late, she’s offered to take your daughter home with her. She’s the one who thinks you might as well make it a regular arrangement. You agree and move a standing afternoon appointment to every other Thursday.",
+      "By the end of the second month, you’ve covered all your Thursdays and most of hers. Twice she’s canceled while you were already on your way to the appointment. As you try to get your old time slot back, you might find yourself wondering what possessed you to count on somebody you’d known for such a short time.",
+      "It’s easy now to pick out the few months of acquaintance as the detail that ought to have settled the matter. Those three afternoons when she came through for you look a little different, too. You can see how much easier it might be to offer a ride on a day that happens to be free than to keep every other Thursday free indefinitely. You might well want to ask about that distinction next time.",
+      "Still, imagine trying to explain your decision to a friend on the afternoon you made it. You had some experience of this parent’s reliability. She knew what time school let out, how long the drive took, and what it was like to have both kids in the back seat. How much more would your friend have wanted you to find out before you could go ahead and move an appointment?",
+      "Jane seems especially keen for Elizabeth to remember what it was like when they had the same information and drew different conclusions. She’s willing to give her sister credit for seeing what was coming. What she hopes to keep for herself, I think, is the freedom to take pleasure in the next person who goes out of her way to be Jane’s friend."
+    ],
+    "question": "Thinking back to a time someone let you down, at what point did you have enough information to expect something different from them?",
+    "date": "2026-12-27",
+    "slug": "2026-12-27-would-jane-bennet-trust-caroline-all-over-again",
+    "book_id": 1342,
+    "book_title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "source_url": "https://www.gutenberg.org/ebooks/1342",
+    "source_start": 1111,
+    "source_end": 1123,
+    "source_sha256": "81300b79e8a8d65ac530a97578417d06137e3bbc90622a10a65e5036183d2500"
   }
 ]
