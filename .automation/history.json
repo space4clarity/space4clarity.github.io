@@ -1928,5 +1928,34 @@
     "source_start": 310,
     "source_end": 354,
     "source_sha256": "81300b79e8a8d65ac530a97578417d06137e3bbc90622a10a65e5036183d2500"
+  },
+  {
+    "title": "The Conversation Felix Walks In On",
+    "summary": "In Frankenstein, Felix arrives just in time to see a stranger clinging to his father and too late to hear what his father has offered to do.",
+    "topic": "How arriving at the most alarming moment of an encounter can obscure the part someone we love has chosen to play in it",
+    "passage_index": 0,
+    "quote": "If you will unreservedly confide to me the particulars of your tale, I perhaps may be of use in undeceiving them.",
+    "paragraphs": [
+      "By the time Felix walks through the cottage door in Mary Shelley’s Frankenstein, his father has offered to intervene on behalf of a stranger. It was the old man’s idea. There’s a good deal Felix might want to know about the stranger clinging to his father’s knees, but that small piece of information seems especially hard to come by from the doorway.",
+      "The stranger is the creature Victor Frankenstein brought to life. He’s been watching the family for months and longs to be welcomed into their company. Knowing how badly people have reacted to the sight of him, he’s picked a time to introduce himself when the younger members of the household are out for a walk. Old De Lacey, who is blind, will have a chance to hear him out.",
+      "For much of their conversation, the creature manages to keep from De Lacey the identity of the friends whose goodwill he hopes to win. He describes his lonely circumstances and the poor opinion he believes these people have of him. De Lacey takes quite an interest. He asks where the friends live. He thinks he might be able to clear up the misunderstanding. He even volunteers a little of his own family’s experience of being unjustly condemned.",
+      "Then the creature hears footsteps. In a rush, he takes De Lacey’s hand and reveals that the friends he’s been talking about are De Lacey and his family. The old man barely has time to ask who he is before the door opens. Felix pulls the creature off his father, throws him down and beats him with a stick.",
+      "We get no account from Felix of what he thinks he’s walked in on. It’s easy enough to imagine being frightened for his father. What’s harder to imagine is how, looking at those two figures, he could have guessed which of them had been offering the other protection just a minute ago.",
+      "Suppose you arrive at your mother’s apartment on Saturday morning and find a neighbor at her kitchen table with a stack of unpaid bills. Your mother has her checkbook open. You know she’s been putting off getting a cracked tooth fixed until her next pension payment comes in. The neighbor is leaning over her shoulder, pointing to a figure on a page.",
+      "You might feel a considerable urge to get him out of the kitchen. And suppose you manage to get him out politely enough, only to learn that your mother went down the hall that morning to invite him over. She’d heard his electricity was about to be shut off and wanted to see how much it would cost to keep it on.",
+      "There’s still the matter of the tooth. You might also know things about this neighbor that give you good reason to be wary of him. But it could come as quite a surprise to your mother to discover that you believe she needs help getting out of a conversation she took some trouble to arrange. Perhaps she’d been hoping you could sit down with them and make sense of the charges.",
+      "One of the painful uncertainties Shelley leaves us with is how much of De Lacey’s offer would have survived the creature’s revelation. He’d been willing to put in a good word with a family he understood to live somewhere nearby. Now he’s being asked to welcome a stranger into his own family, and the stranger has hold of his hand. His startled question is the last we hear from him in the encounter.",
+      "There’s very little time here for anyone to think. Still, after all the care the creature has taken to get a few minutes alone with De Lacey, it’s striking how much depends on whether the old man gets another moment to speak once his children are home."
+    ],
+    "question": "When you’ve stepped in to protect someone close to you, what have you been able to find out afterward about how they wanted the encounter to go?",
+    "date": "2027-01-01",
+    "slug": "2027-01-01-the-conversation-felix-walks-in-on",
+    "book_id": 84,
+    "book_title": "Frankenstein",
+    "author": "Mary Shelley",
+    "source_url": "https://www.gutenberg.org/ebooks/84",
+    "source_start": 416,
+    "source_end": 444,
+    "source_sha256": "06c37d2c52d208d3d81eb12c3b10b5edbd7728b73554325ddceadbe2fb427e77"
   }
 ]
